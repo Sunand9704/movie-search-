@@ -1,0 +1,101 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(160deg, #0f0c29, #1b1b3a 50%, #24243e);
+  background-attachment: fixed;
+  color: #eee;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.6rem;
+  margin: 0 0 24px;
+  background: linear-gradient(90deg, #ff512f, #f09819);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+input {
+  flex: 1;
+  padding: 14px 18px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: 2px solid transparent;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus { border-color: #f09819; }
+
+button {
+  padding: 14px 26px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #ff512f, #f09819);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 81, 47, 0.4);
+}
+
+#message {
+  text-align: center;
+  margin: 28px 0;
+  color: #b8b8d0;
+  font-size: 1.05rem;
+}
+
+#results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.movie {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.movie:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+}
+
+.movie img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.movie div { padding: 14px; }
+.movie h3 { margin: 0 0 8px; font-size: 16px; color: #f5b041; }
+.movie p { margin: 0; font-size: 13px; line-height: 1.5; color: #c4c4d8; }
+
+@media (max-width: 500px) {
+  h1 { font-size: 2rem; }
+  form { flex-direction: column; }
+}
